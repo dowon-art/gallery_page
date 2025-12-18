@@ -1,0 +1,20 @@
+@charset "utf-8";
+* {margin: 0; padding: 0;}
+ article h1 { font-size: 3.75em /* 60px */;}
+ article p { font-size: 30px;}
+ article a { font-size: 0.9375em /* 15px */;}
+
+ /* 폰트 스타일 */
+ ul.family { font-size: 40px;}
+ ul.family li:nth-child(1) { font-family: "돋움";}
+ ul.family li:nth-child(2) { font-family: "Nanum Gothic"; font-weight:700; color: #FAEAB1;}
+ ul.family li:nth-child(3) { font-family: serif;}/* san-serif */
+ ul.family li:nth-child(4) { font-family: "Monoton"; color: #0044;}
+
+ p.text1, p.text2, p.text3, p.text4 { width: 800px; font-size: 20px;}
+ p.text1 { line-height: 40px;}/* line-height:행간 */
+ p.text2 { line-height: 1.5; text-align: right; letter-spacing: 2px;}
+ p.text3 { line-height: 1.5; text-align:center; letter-spacing: -2px;}
+ p.text4 { line-height: 1.5; text-align:justify;}/* 양쪽정렬 */
+
+div.valign {width: 500px; height: 500px; border: 1px solid #000; margin: 0 auto; line-height: 500px; text-align: center;}

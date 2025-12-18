@@ -1,0 +1,96 @@
+@charset "utf-8";
+@import url('https://fonts.googleapis.com/css2?family=Orbitron&display=swap');
+* { margin: 0; padding: 0;}
+a { text-decoration: none; outline: 0; }
+img { border: 0;}
+li { list-style: none;}
+body { font: 17px/1.4 "orbitron"; letter-spacing: 1px; color: #ddd; background: #000;}
+
+/* main */
+main.wrap { position: fixed; width: 100%; height: 100%; perspective: 1300px;}
+main.wrap > video { width: 100%; height: 100%; object-fit: cover; position: fixed; opacity: 0.5;}
+
+/* section */
+.wrap #circle { width: 600px; height: 800px; position: absolute; top: 50%; left: 50%; margin-top: -400px; margin-left: -300px;}
+#circle article { width: 100%; height: 100%; position: absolute; top:0; left:0;  display: none;}
+#circle article h1 { position: absolute; left: 0; top: 0; font-size: 30px; opacity: 0; transition: all 0.5s;}
+#circle article:hover h1 { top:-60px; opacity: 1;}
+#circle article .inner>div { width: 100%; height: 100%; border: 1px solid rgba(255,255,255,0.5); box-sizing: border-box; background: rgba(255,255,255,0.06); padding: 50px; position: relative; opacity: 0.7; overflow: hidden; cursor:pointer; transition: all 0.5s;}
+#circle article .inner>div:hover { background: rgba(255, 255, 255, 0.15); transform: scale(1.03); opacity: 1;}
+
+/* face1 */
+#circle .face1 { /* display: block; */ }
+#circle .face1 .inner>div { width: 290px; height: 254px; float: left; margin-bottom: 20px; text-align: center;}
+#circle .inner>div p i { font-size: 100px;transition: all 0.5s; opacity: 0.7;}
+#circle .face1 .inner>div h2 { margin-right:20px; letter-spacing: 2px; transition: all 0.5s;}
+#circle .face1 .inner>div:nth-of-type(odd) { margin-right: 20px;}
+
+/* 공통 css(face) */
+#circle article .inner>div:hover i { color:lightcyan; text-shadow: 0 0 10px aqua; transform: scale(1.2); opacity: 1;}
+#circle article .inner>div:hover h2 { color:lightcyan; text-shadow: 0 0 10px aqua;}
+
+/* face2 */
+#circle .face2 { }
+#circle .face2 .inner>div { width: 100%; height: 100%;}
+#circle .face2 .inner>div img { width: 100%; margin: 30px 0 40px;}
+#circle .face2 .inner>div h3 { color:#fff; margin-bottom: 20px;}
+#circle .face2 .inner>div p { font: 18px/1.3 "arial"; color:#ccc}
+
+/* face3 */
+#circle .face3 { /* display: block; */}
+#circle .face3 .inner>div { width: 100%; height: 253px; margin-bottom:20px;}
+#circle .face3 .inner>div .pic { width: 120px; height: 120px; background-repeat: no-repeat; background-position: center top; overflow: hidden; border-radius: 60px; border: 1px solid #fff; float: left; position: relative; top: 15px; background-size: cover;}
+
+/* background */
+#circle .face3 .inner>div:nth-of-type(1) .pic { background-image: url(../img/member1.jpg);}
+#circle .face3 .inner>div:nth-of-type(2) .pic { background-image: url(../img/member2.jpg);}
+#circle .face3 .inner>div:nth-of-type(3) .pic { background-image: url(../img/member3.jpg);}
+
+#circle .face3 .inner>div .con { width: 340px; float: right;}
+#circle .face3 .inner>div .con h2 { color:#fff}
+#circle .face3 .inner>div .con p { font: 18px/1.3 "arial"; margin-top: 20px; text-align: justify;}
+#circle .face3 .inner>div .con span { position: absolute; bottom: 50px; right: 50px; font: 12px/1 "orbitron"; color:#0ff; opacity: 0.5;}
+
+/* face4 */
+#circle .face4 { /* display: block; */}
+#circle .face4 .inner>div p { font: 16px/1.3 "arial"; color:#bbb; margin-top: 20px; text-align: justify;}
+#circle .face4 .inner>div:nth-of-type(1) { width: 100%; height:600px; margin-bottom: 20px;}
+#circle .face4 .inner>div:nth-of-type(1) video { width: 100%; border: 1px solid #fff; margin-bottom: 30px;}
+#circle .face4 .inner>div:nth-of-type(2) { width: 100%; height: 180px;}
+#circle .face4 .inner>div:nth-of-type(2) p { float: left;}
+#circle .face4 .inner>div:nth-of-type(2) em { float: right; font-size: 12px; color:#ccc; margin-top: 23px;}
+
+/* face5 */
+#circle .face5 { /* display: block; */}
+#circle .face5 .inner>div { width: 100%; height: 100%;}
+#circle .face5 .inner>div img { margin-bottom: 40px;}
+#circle .face5 .inner>div .pic { width: 100%; height: 250px; border: 1px solid #bbb; box-sizing: border-box; background:url(../img/robot.png) center/cover rgba(0,0,0,0.3) no-repeat; margin-bottom: 50px;}
+#circle .face5 .inner>div .reflection { position: absolute; top: 100%; right: 0; transition: all 0.5s;}
+#circle .face5:hover .inner>div .reflection { top: -40%;}
+
+/* face5 */
+#circle .face6 { /* display: block; */}
+#circle .face6 .inner>div { width: 100%; height: 185px; margin-bottom:20px;}
+#circle .face6 .inner>div i { width: 22%; height: 100%; border-right: 1px solid #bbb; float: left; line-height: 90px; box-sizing: border-box; padding-left: 15px; font-size: 50px; position: relative; color: #fff;}
+#circle .face6 .inner>div .con { width: 75%; height: 100%; box-sizing: border-box; padding-left: 40px; float: right;}
+#circle .face6 .inner>div .con p { font: 18px/1 "arial"; color:#999; text-align: justify;}
+
+/* face7 */
+#circle .face7 { /* display: block; */}
+#circle .face7 .inner>div { width: 100%; height: 100%;}
+#circle .face7 .inner>div>div { width: 100%; height: 100%; position: relative; overflow: hidden; border: 1px solid #aaa; box-sizing: border-box;}
+#circle .face7 .inner>div>div video { width: 100%; height: 100%;object-fit:cover; opacity: 0.9;}
+#circle .face7 .inner>div>div h2 { position: absolute; top: 140px; left: 50px; font-size: 40px; color: #fff; text-align: left; line-height: 1.1; text-shadow: 2px 2px 5px #555; z-index: 2;}
+#circle .face7 .inner>div>div img:nth-of-type(2) { position: absolute; bottom: 0; right: 0;}
+#circle .face7 .inner>div>div img:nth-of-type(2) { position: absolute; bottom: 85px; right: -18px; width: 90%;}
+
+/* face8 */
+#circle .face8 { display: block;}
+#circle .face8 .inner>div:nth-of-type(1) { width: 100%; height: 400px; margin-bottom: 20px;}
+#circle .face8 .inner>div:nth-of-type(1) i { color:#fff; font-size: 200px; position: absolute; bottom: 60px; left: 50px; opacity: 0.9;}
+#circle .face8 .inner>div:nth-of-type(1) span { font-weight: 700; font-size: 120px; position: absolute; bottom: 60px; right: 60px;}
+#circle .face8 .inner>div:nth-of-type(1) span em { font:700 60px/1 "arial"; position: absolute; right: -20px; top: -20px;}
+
+#circle .face8 .inner>div:nth-of-type(2) { width: 290%; height: 380px; margin-right: 20px; float: left; text-align: center;}
+#circle .face8 .inner>div:nth-of-type(2) i { font-size: 120px;}
+
